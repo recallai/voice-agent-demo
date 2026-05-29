@@ -141,6 +141,7 @@ You can modify the initial prompt of the agent by editing the `conversation_conf
 Build the client application:
 
 ```bash
+cd client
 npm run build
 ```
 
